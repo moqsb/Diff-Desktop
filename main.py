@@ -14,3 +14,5 @@ if __name__ == "__main__":
 
     multiprocessing.freeze_support()
     run()
+
+##version 0.1.0
